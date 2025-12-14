@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript & DOM Test</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #a8edea, #fed6e3);
+      color: #333;
+      padding: 20px;
+      margin: 0;
+    }
+
+    h2 {
+      text-align: center;
+      color: #1a73e8;
+      margin-bottom: 30px;
+      text-shadow: 1px 1px 2px #fff;
+    }
+
+    .savol {
+      background: #ffffffcc;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 15px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .savol:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+    }
+
+    p {
+      font-weight: 500;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0;
+      padding: 10px 15px;
+      border-radius: 10px;
+      background: #f0f4f8;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    input[type="radio"] {
+      margin-right: 10px;
+    }
+
+    label:hover {
+      background: #d0e6ff;
+      transform: scale(1.02);
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      margin-top: 15px;
+      background: #1a73e8;
+      color: #fff;
+      font-size: 18px;
+      font-weight: 500;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background: #155bb5;
+      transform: scale(1.03);
+    }
+
+    .natija {
+      margin-top: 25px;
+      padding: 20px;
+      background: #fffae6;
+      border-left: 8px solid #fbbc05;
+      font-weight: bold;
+      font-size: 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 10px; }
+      button { font-size: 16px; padding: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+<h2>JavaScript & DOM Mini-Test (10 Savol)</h2>
+
+<!-- 10 Savol -->
+<div class="savol">
+  <p>1. DOM elementini olish: <br>let x = document.getElementById("salom");</p>
+  <label><input type="radio" name="q1" value="A"> HTML elementni id="salom" bo‘yicha topadi</label>
+  <label><input type="radio" name="q1" value="B"> Matnni o‘zgartiradi</label>
+  <label><input type="radio" name="q1" value="C"> Button bosilganda ishlaydi</label>
+  <label><input type="radio" name="q1" value="D"> Hech narsa qilmaydi</label>
+</div>
+
+<div class="savol">
+  <p>2. Matnni o‘zgartirish: <br>
+  &lt;p id="text"&gt;Salom&lt;/p&gt;<br>
+  document.getElementById("text").textContent = "Hello";</p>
+  <label><input type="radio" name="q2" value="A"> Hech narsa o‘zgarmaydi</label>
+  <label><input type="radio" name="q2" value="B"> Matn “Salom” → “Hello” ga o‘zgaradi</label>
+  <label><input type="radio" name="q2" value="C"> Yangi element yaratiladi</label>
+  <label><input type="radio" name="q2" value="D"> Matn o‘chadi</label>
+</div>
+
+<div class="savol">
+  <p>3. Matnni yashirish: <br>document.getElementById("hide").style.display = "none";</p>
+  <label><input type="radio" name="q3" value="A"> Matnni yashiradi</label>
+  <label><input type="radio" name="q3" value="B"> Matn rangini qizil qiladi</label>
+  <label><input type="radio" name="q3" value="C"> Matnni o‘chiradi</label>
+  <label><input type="radio" name="q3" value="D"> Hech narsa qilmaydi</label>
+</div>
+
+<div class="savol">
+  <p>4. Hisoblagich: <br>Matnni 1 ga oshirish</p>
+  <label><input type="radio" name="q4" value="A"> document.getElementById("son").textContent = Number(s) + 1;</label>
+  <label><input type="radio" name="q4" value="B"> document.getElementById("son").style.color = "red";</label>
+  <label><input type="radio" name="q4" value="C"> document.getElementById("son").style.display = "none";</label>
+  <label><input type="radio" name="q4" value="D"> document.write("1");</label>
+</div>
+
+<div class="savol">
+  <p>5. Inputdan matn olish:</p>
+  <label><input type="radio" name="q5" value="A"> let x = document.getElementById("input1").value;</label>
+  <label><input type="radio" name="q5" value="B"> document.getElementById("input1").textContent;</label>
+  <label><input type="radio" name="q5" value="C"> document.getElementById("input1").style.color;</label>
+  <label><input type="radio" name="q5" value="D"> Hech narsa qilmaydi</label>
+</div>
+
+<div class="savol">
+  <p>6. JavaScript bilan QR kod yaratish kutubxonasi:</p>
+  <label><input type="radio" name="q6" value="A"> QRCode.js</label>
+  <label><input type="radio" name="q6" value="B"> React.js</label>
+  <label><input type="radio" name="q6" value="C"> Node.js</label>
+  <label><input type="radio" name="q6" value="D"> CSS</label>
+</div>
+
+<div class="savol">
+  <p>7. Funksiya chaqirish:</p>
+  <label><input type="radio" name="q7" value="A"> hello(); console.log("Salom");</label>
+  <label><input type="radio" name="q7" value="B"> document.write("Salom");</label>
+  <label><input type="radio" name="q7" value="C"> document.getElementById("salom").textContent="Salom";</label>
+  <label><input type="radio" name="q7" value="D"> alert("Salom");</label>
+</div>
+
+<div class="savol">
+  <p>8. Matnni qizil qilish:</p>
+  <label><input type="radio" name="q8" value="A"> document.getElementById("text").style.color = "red";</label>
+  <label><input type="radio" name="q8" value="B"> document.getElementById("text").style.display = "none";</label>
+  <label><input type="radio" name="q8" value="C"> document.getElementById("text").textContent="red";</label>
+  <label><input type="radio" name="q8" value="D"> Hech narsa qilmaydi</label>
+</div>
+
+<div class="savol">
+  <p>9. Button bosilganda funksiya ishlaydi:</p>
+  <label><input type="radio" name="q9" value="A"> &lt;button onclick="myFunction()"&gt;Bos&lt;/button&gt;</label>
+  <label><input type="radio" name="q9" value="B"> &lt;button&gt;Bos&lt;/button&gt;</label>
+  <label><input type="radio" name="q9" value="C"> <script>myFunction();</script></label>
+  <label><input type="radio" name="q9" value="D"> &lt;button id="myFunction"&gt;Bos&lt;/button&gt;</label>
+</div>
+
+<div class="savol">
+  <p>10. DOM nima?</p>
+  <label><input type="radio" name="q10" value="A"> HTML sahifani JavaScript orqali boshqarish tizimi</label>
+  <label><input type="radio" name="q10" value="B"> CSS ranglarini o‘zgartirish</label>
+  <label><input type="radio" name="q10" value="C"> Faqat matn yozish</label>
+  <label><input type="radio" name="q10" value="D"> Faqat rasm yaratish</label>
+</div>
+
+<button onclick="tekshir()">Natijani tekshir</button>
+
+<div class="natija" id="natija"></div>
+
+<script>
+function tekshir() {
+  let score = 0;
+  const javoblar = {q1:"A", q2:"B", q3:"A", q4:"A", q5:"A", q6:"A", q7:"A", q8:"A", q9:"A", q10:"A"};
+  for (let q in javoblar) {
+    const radios = document.getElementsByName(q);
+    for (let i=0;i<radios.length;i++){
+      if(radios[i].checked && radios[i].value === javoblar[q]) score++;
+    }
+  }
+  document.getElementById("natija").textContent = "Sizning natijangiz: " + score + "/10";
+}
+</script>
+
+</body>
+</html>
